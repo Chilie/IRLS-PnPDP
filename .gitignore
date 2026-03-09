@@ -1,0 +1,30 @@
+# Python
+# Byte-code files
+*.pyc
+__pycache__/
+
+# Distribution / packaging
+.Python
+build/
+dist/
+wheels/
+*.egg-info/
+*.whl
+
+# Virtual environment
+venv/
+env/
+# For a library, you might want to ignore .python-version; otherwise, check it in:
+# .python-version 
+
+# IDEs and editors
+.idea/  # Pycharm
+.vscode/ # VS Code
+*.swp # vim
+
+# Miscellaneous
+.env # Environment variables
+.pytest_cache/
+nosetests.xml
+coverage/
+*.log

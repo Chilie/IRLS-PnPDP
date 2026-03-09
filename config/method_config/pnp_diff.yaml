@@ -1,0 +1,14 @@
+# METHOD:
+#     lmbda: 7.0
+#     zeta: 0.3
+#     sigma: 0.05
+#     max_iter: 100
+#     gamma_style: 'alpha_1_minus_t'
+METHOD:
+    lmbda: 7.0
+    zeta: 0.3
+    sigma: 0.05
+    max_iter: 100
+    p_value: 1.0
+    sp_rate: 1.0
+    lr: 1.0
